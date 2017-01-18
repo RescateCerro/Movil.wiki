@@ -1,4 +1,4 @@
-# Total Horas año 2017: 8:30 hrs.
+# Total Horas año 2017: 10:30 hrs.
 
 Día 03-01-2017
 Tiempo: 02:00 hrs
