@@ -15,3 +15,8 @@ Día 15-01-2017
 Tiempo:05:00 hrs.
 ### Enfoque del trabajo tarea: 
 https://github.com/RescateCerro/Movil/issues/6
+
+Día 17-01-2017
+Tiempo: 02:00 hrs.
+### Enfoque del trabajo tarea: 
+https://github.com/RescateCerro/Movil/issues/6
